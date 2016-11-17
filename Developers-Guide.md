@@ -12,7 +12,8 @@ We use the github [fork and pull review process](https://help.github.com/article
 
 Add an upstream remote so you can easily keep up to date with the main repository:
 
-git remote add upstream https://github.com/google/turbinia.git
+    $ git remote add upstream https://github.com/google/turbinia.git
+
 To update your local repo from the main:
 
     $ git pull upstream master
@@ -28,12 +29,13 @@ The code is easy to maintain and understand. As a developer you'll sometimes fin
 With the code review process we ensure that at least two eyes looked over the code in hopes of finding potential bugs or errors (before they become bugs and errors). This also improves the overall code quality and makes sure that every developer knows to (largely) expect the same coding style.
 
 #### Style guide
-We primarily follow the [Google Python Style Guide](https://google-styleguide.googlecode.com/svn/trunk/pyguide.html). Various Turbinia specific additions/variations are:
+We primarily follow the [Google Python Style Guide](https://google-styleguide.googlecode.com/svn/trunk/pyguide.html), but have some exceptions that make it the same as the [Plaso style guide](https://github.com/log2timeline/plaso/wiki/Style-guide).  The largest changes are as follows, but the full details can be found at the [Plaso style guide](https://github.com/log2timeline/plaso/wiki/Style-guide).
 
+* Indent your code blocks with 2 spaces (not 4 as in the style guide).
 * Quote strings as ' or """ instead of "
 * Textual strings should be Unicode strings and hence defined as u'string'
-Use the format() function instead of the %-way of formatting strings.
-Use positional or parameter format specifiers with typing e.g. '{0:s}' or '{text:s}' instead of '{0}', '{}' or '{:s}'. If we ever want to have language specific output strings we don't need to change the entire codebase. It also makes is easier in determining what type every parameter is expected to be.
+* Use the format() function instead of the %-way of formatting strings.
+  * Use positional or parameter format specifiers with typing e.g. '{0:s}' or '{text:s}' instead of '{0}', '{}' or '{:s}'. If we ever want to have language specific output strings we don't need to change the entire codebase. It also makes is easier in determining what type every parameter is expected to be.
 * Use "cls" as the name of the class variable in preference of "klass"
 * When catching exceptions use "as exception:" not some alternative form like "as error:" or "as details:"
 * Use textual pylint overrides e.g. "# pylint: disable=no-self-argument" instead of "# pylint: disable=E0213". For a list of overrides see: http://docs.pylint.org/features.html
