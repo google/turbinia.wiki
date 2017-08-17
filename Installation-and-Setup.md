@@ -5,7 +5,7 @@ Basic installation steps (very rough for now)
   * sudo apt-get install python-virtualenv
 * Create and activate Virtualenv
   * virtualenv turbinia-env && . turbinia-env/bin/activate 
-* Install google-cloud-sdk: https://cloud.google.com/sdk/docs/quickstart-linux
+* Install [google-cloud-sdk](https://cloud.google.com/sdk/docs/quickstart-linux) 
 * Get auth credentials
   * Create a [scoped service account](https://cloud.google.com/compute/docs/access/service-accounts) (this is the best option).
   * Create a new key for your service account, and then point to it with an environment variable:
