@@ -2,9 +2,9 @@
 Basic installation steps (very rough for now)
 
 * Install virtualenv
-  * sudo apt-get install python-virtualenv
+  * `sudo apt-get install python-virtualenv git`
 * Create and activate Virtualenv
-  * virtualenv turbinia-env && . turbinia-env/bin/activate 
+  * `virtualenv turbinia-env && . turbinia-env/bin/activate` 
 * Install [google-cloud-sdk](https://cloud.google.com/sdk/docs/quickstart-linux) 
 * Get auth credentials
   * Create a [scoped service account](https://cloud.google.com/compute/docs/access/service-accounts) (this is the best option).
@@ -13,10 +13,10 @@ Basic installation steps (very rough for now)
     `export GOOGLE_APPLICATION_CREDENTIALS="/home/foo/service_account_creds.json"`
   * Alternately you can run Turbinia under your own credentials (not recommended).  Run 'gcloud auth login' (may require you to copy/paste url to browser).
   * Or run 'gcloud auth application-default login'
-* sudo apt-get install liblzma-dev
-* pip install --upgrade pip google-api-python-client psq
-* git clone https://github.com/google/turbinia.git
-* curl -O https://raw.githubusercontent.com/log2timeline/plaso/master/requirements.txt
+* `sudo apt-get install liblzma-dev`
+* `pip install --upgrade pip google-api-python-client psq`
+* `git clone https://github.com/google/turbinia.git`
+* `curl -O https://raw.githubusercontent.com/log2timeline/plaso/master/requirements.txt`
 * pip install -r requirements.txt
 * Copy and update Turbinia config (can either put into ~/.turbiniarc or just keep the copy in turbinia/config/turbinia_config.py)
 
