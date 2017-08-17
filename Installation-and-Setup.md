@@ -9,8 +9,7 @@ Basic installation steps (very rough for now)
 * Get auth credentials
   * Create a [scoped service account](https://cloud.google.com/compute/docs/access/service-accounts) (this is the best option).
   * Create a new key for your service account, and then point to it with an environment variable:
-
-    `export GOOGLE_APPLICATION_CREDENTIALS="/home/foo/service_account_creds.json"`
+    * `export GOOGLE_APPLICATION_CREDENTIALS="/home/foo/service_account_creds.json"`
   * Alternately you can run Turbinia under your own credentials (not recommended).  Run 'gcloud auth login' (may require you to copy/paste url to browser).
   * Or run 'gcloud auth application-default login'
 * `sudo apt-get install liblzma-dev`
