@@ -14,12 +14,10 @@ Basic installation steps (very rough for now)
   * Alternately you can run Turbinia under your own credentials (not recommended).  Run 'gcloud auth login' (may require you to copy/paste url to browser).
   * Or run 'gcloud auth application-default login'
 * sudo apt-get install liblzma-dev
-* pip install --upgrade pip 
-* pip install --upgrade google-api-python-client
+* pip install --upgrade pip google-api-python-client psq
 * git clone https://github.com/google/turbinia.git
 * curl -O https://raw.githubusercontent.com/log2timeline/plaso/master/requirements.txt
 * pip install -r requirements.txt
-* pip install psq
 * Copy and update Turbinia config (can either put into ~/.turbiniarc or just keep the copy in turbinia/config/turbinia_config.py)
 
 ## Setup
