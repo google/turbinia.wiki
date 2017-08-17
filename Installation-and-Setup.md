@@ -17,8 +17,8 @@ Basic installation steps (very rough for now)
 * `pip install --upgrade pip google-api-python-client psq`
 * `git clone https://github.com/google/turbinia.git`
 * `curl -O https://raw.githubusercontent.com/log2timeline/plaso/master/requirements.txt`
-* pip install -r requirements.txt
-* Copy and update Turbinia config (can either put into ~/.turbiniarc or just keep the copy in turbinia/config/turbinia_config.py)
+* `pip install -r requirements.txt`
+* Copy and update Turbinia config (can either put into `~/.turbiniarc` or just keep the copy in `turbinia/config/turbinia_config.py`)
 
 ## Setup
 Turbinia can be run either in the cloud, or on local machines.  If you run Turbinia on local machines, it will still use cloud PubSub for the client to talk to the server, and for the server to talk to the worker nodes.
