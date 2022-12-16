@@ -1,4 +1,1 @@
-Welcome to the turbinia wiki
-
-* [Installation and Setup](/google/turbinia/blob/master/docs/install.md)
-* [Developers guide](Developers-Guide)
+The main documentation for Turbinia can be [found here](https://turbinia.readthedocs.io/). You can also find out more about the architecture and [how it works here](https://turbinia.readthedocs.io/en/latest/user/how-it-works.html).
